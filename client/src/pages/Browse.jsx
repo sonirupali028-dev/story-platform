@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 
 const bodyParts = [
   'All', 'Eye', 'Face', 'Hair', 'Nose', 'Teeth',
@@ -72,7 +73,9 @@ function Browse() {
               className="bg-white border border-[#E2D9CF] rounded-2xl p-6"
             >
               <div className="text-sm font-bold text-[#B4532F] uppercase">{story.part}</div>
-              <div className="mt-2 text-xl font-bold">{story.title}</div>
+              <Link to={`/story/${story.id}`} className="mt-2 block text-xl font-bold hover:text-[#2F7A76]">
+  {story.title}
+</Link>
               <p className="mt-2 text-base leading-relaxed text-[#4A5568]">{story.preview}</p>
               <div className="mt-4 text-[15px] text-[#4A5568]">
                 {story.author} · Written in {story.lang}

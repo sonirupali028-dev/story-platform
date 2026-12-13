@@ -3,6 +3,7 @@ import Navbar from './components/Navbar'
 import Home from './pages/Home'
 import Write from './pages/Write'
 import Browse from './pages/Browse'
+import Story from './pages/Story'
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/write" element={<Write />} />
         <Route path="/browse" element={<Browse />} />
+        <Route path="/story/:id" element={<Story />} />
       </Routes>
     </div>
   )
